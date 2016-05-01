@@ -1,0 +1,5 @@
+The Problem of real-time processing has been largely addressed. Prior to this, it was nearly impossible to get adequate results from the pure-python code when trying to make something that could read and write signals in real time. Now however, by using the Raspberry Pi as a wrapper for the python code, the Pi's processor can shoulder much of the burden and can process signals in real time. 
+
+There IS still some depreciation of fidelity, but that's largely due to hardware/equipment limitations and unoptimised code. While the Pi is cool, it still doesn't have an extremely powerful processor; the cable are old, the microphones I've been using are off-brand, and the python code is probably far from optimal. The last thing could also explain the slight delay from the poor integration from the python code into PD.
+
+~Fortune
