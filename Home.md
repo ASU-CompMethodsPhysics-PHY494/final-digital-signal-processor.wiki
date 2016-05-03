@@ -13,3 +13,5 @@ Fortune: The Problem of real-time processing has been largely addressed. Prior t
 There IS still some depreciation of fidelity, but that's largely due to hardware/equipment limitations and unoptimised code. While the Pi is cool, it still doesn't have an extremely powerful processor; the cable are old, the microphones I've been using are off-brand, and the python code is probably far from optimal. The last thing could also explain the slight delay from the poor integration from the python code into PD.
 
 Hugo: Oh shit, I forgot to write in here... Um, yeah there's a collection of base functions and a compiled "slider" for averaging a few of the wave types (sine, saw, and square) with another version that includes phase shifting capabilities (improperly labeled as delays, because I am good at words).
+
+Trevor:I uploaded the effect that turns images into wave forms using Fourier transforms. The poster is on google docs also.
