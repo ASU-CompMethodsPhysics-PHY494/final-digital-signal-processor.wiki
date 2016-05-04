@@ -5,3 +5,6 @@ This project serves as a stable proof-of-concept for the further development of 
 
 
 
+Note; I tried to make this sound professional— geared towards the wording/jargon it would use at a professional symposium, as opposed to a school-project. It tended to ramble a bit, though.
+~Fortune
+Current Word count: 187
